@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Musical Practice Timer – Support</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f0f13;
+      color: #e0e0e8;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      padding: 60px 24px 48px;
+      text-align: center;
+      border-bottom: 1px solid #2a2a3e;
+    }
+
+    header .icon { font-size: 64px; margin-bottom: 16px; }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      color: #9090b0;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    section { margin-bottom: 56px; }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #c8b6ff;
+      margin-bottom: 20px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #2a2a3e;
+    }
+
+    p { margin-bottom: 14px; color: #c0c0d0; }
+
+    ol, ul { padding-left: 22px; margin-bottom: 14px; color: #c0c0d0; }
+    li { margin-bottom: 8px; }
+
+    .faq-item { margin-bottom: 28px; }
+    .faq-item strong { color: #e0e0f0; display: block; margin-bottom: 6px; }
+
+    a { color: #c8b6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .contact-box {
+      background: #1a1a2e;
+      border: 1px solid #2a2a3e;
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .contact-box p { margin: 0; }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.85rem;
+      color: #505070;
+      border-top: 1px solid #2a2a3e;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="icon">🎹</div>
+  <h1>Musical Practice Timer</h1>
+  <p>Automatically track your real practice time using on-device AI. No breaks counted.</p>
+</header>
+
+<main>
+
+  <!-- HOW TO USE -->
+  <section id="how-to-use">
+    <h2>How to Use</h2>
+    <ol>
+      <li>Open the app and tap the <strong>Start</strong> button.</li>
+      <li>Grant microphone access when prompted — the app needs it to hear when you're playing.</li>
+      <li>Place your phone near your instrument and start playing. The timer starts automatically when sound is detected.</li>
+      <li>When you take a break, the timer pauses on its own. It resumes when you start playing again.</li>
+      <li>Tap <strong>Stop</strong> when your session is done. The session is saved to your history.</li>
+    </ol>
+    <p>To change the instrument, detection threshold, or daily goal, tap the <strong>Settings</strong> icon in the top-right corner.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <strong>The timer isn't starting when I play.</strong>
+      <p>Make sure microphone access is granted: go to iPhone Settings → Musical Practice Timer → Microphone and toggle it on. Also check that the correct instrument is selected in Settings. If your instrument isn't detected reliably, try lowering the Detection Threshold slider.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>The timer keeps running even when I stop playing.</strong>
+      <p>This is by design — there's a short grace period before the timer pauses, so brief rests between phrases don't break your interval. You can adjust the silence gap in Settings, or tap Pause manually if you're taking a longer break.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Does the app record my playing?</strong>
+      <p>No. The app analyses the microphone volume level in real time using an on-device AI model. No audio is ever recorded, stored, or transmitted. Everything runs locally on your device.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Does it work with the screen off?</strong>
+      <p>Yes. Lock your phone and practice freely — the app continues detecting and timing in the background. Unlock any time to check your progress.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Which instruments are supported?</strong>
+      <p>Piano, acoustic guitar, electric guitar, drums, violin, cello, trumpet, flute, clarinet, saxophone, and ukulele. Select your instrument in Settings before starting a session.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>My session history is missing / data was lost.</strong>
+      <p>Session data is stored locally on your device and is not backed up to the cloud. If you deleted and reinstalled the app, previous sessions cannot be recovered. We recommend using iCloud Backup to protect your device data.</p>
+    </div>
+  </section>
+
+  <!-- SUPPORT -->
+  <section id="support">
+    <h2>Contact Support</h2>
+    <div class="contact-box">
+      <p>Have a question or found a bug? Email us at<br />
+      <a href="mailto:siliconimaginations@gmail.com">siliconimaginations@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- PRIVACY POLICY -->
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p>Last updated: May 2026</p>
+
+    <p><strong>Microphone</strong><br />
+    Musical Practice Timer uses the microphone solely to detect when you are playing a musical instrument. Audio is processed in real time on your device using an on-device machine learning model. No audio is recorded, stored, or transmitted to any server.</p>
+
+    <p><strong>Data collection</strong><br />
+    Musical Practice Timer does not collect any personal data. The app does not require an account, does not connect to the internet, and does not use any analytics or advertising SDKs.</p>
+
+    <p><strong>Data stored on device</strong><br />
+    Practice session history (start time, duration, and instrument) is stored locally on your device using a local database. This data never leaves your device.</p>
+
+    <p><strong>Third-party services</strong><br />
+    Musical Practice Timer does not integrate any third-party services, analytics platforms, or advertising networks.</p>
+
+    <p><strong>Changes to this policy</strong><br />
+    If this policy changes in a future version, the updated policy will be posted at this URL.</p>
+
+    <p><strong>Contact</strong><br />
+    Questions about privacy? Email <a href="mailto:siliconimaginations@gmail.com">siliconimaginations@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Silicon Imaginations · <a href="#privacy">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
